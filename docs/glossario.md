@@ -1,7 +1,7 @@
 # Glossário
 
 Siglas usadas neste manual, em ordem alfabética. Voltar ao
-[índice](../README.md).
+[índice](../).
 
 | Sigla | Significado | Onde aparece |
 |---|---|---|

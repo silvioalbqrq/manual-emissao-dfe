@@ -1,7 +1,7 @@
 # MDF-e — Manifesto Eletrônico de Documentos Fiscais, modelo 58
 
 Base: Ato Conjunto RFB/CGIBS nº 12/2026, Capítulo VIII, arts. 77 a 83.
-Voltar ao [índice](../README.md).
+Voltar ao [índice](../).
 
 ## O que é
 

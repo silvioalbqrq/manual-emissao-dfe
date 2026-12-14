@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: "pt-BR" }}">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+    <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
+    {% include head-custom.html %}
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    {% if site.title and site.title != page.title %}
+    <header>
+      <div class="container-lg px-3 pt-3">
+        <p class="site-title"><a href="{{ "/" | absolute_url }}">{{ site.title }}</a></p>
+      </div>
+    </header>
+    {% endif %}
+
+    <main id="conteudo" class="container-lg px-3 my-5 markdown-body">
+      {{ content }}
+    </main>
+
+    {% if site.github.private != true and site.github.license %}
+    <footer class="container-lg px-3">
+      <div class="footer border-top border-gray-light mt-5 pt-3 text-right text-gray">
+        This site is open source. {% github_edit_link "Improve this page" %}.
+      </div>
+    </footer>
+    {% endif %}
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous" defer></script>
+    <script>document.addEventListener('DOMContentLoaded',function(){anchors.add();});</script>
+    <!-- shortcut: o kramdown do Jekyll não emite caption/scope; anotar via JS até ser viável HTML nativo nas tabelas -->
+    <script>
+    document.querySelectorAll('.markdown-body table').forEach(function(table){
+      table.querySelectorAll('thead th').forEach(function(th){th.scope='col';});
+      var cap=table.querySelector(':scope > caption');
+      if(!cap){
+        var prev=null;
+        document.querySelectorAll('.markdown-body h2,.markdown-body h3').forEach(function(h){
+          if(h.compareDocumentPosition(table)&Node.DOCUMENT_POSITION_FOLLOWING) prev=h;
+        });
+        cap=document.createElement('caption');
+        cap.textContent=prev?prev.textContent.trim():'Tabela';
+        table.insertBefore(cap,table.firstChild);
+      }
+      table.tabIndex=0;
+      table.setAttribute('role','region');
+      table.setAttribute('aria-label',cap.textContent.trim());
+    });
+    </script>
+  </body>
+</html>

@@ -1,7 +1,7 @@
 # NFS-e — Nota Fiscal de Serviços Eletrônica
 
 Base: Ato Conjunto RFB/CGIBS nº 12/2026, Capítulo IV, arts. 23 a 40.
-Voltar ao [índice](../README.md).
+Voltar ao [índice](../).
 
 ## O que é
 

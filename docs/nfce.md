@@ -1,7 +1,7 @@
 # NFC-e — Nota Fiscal de Consumidor Eletrônica, modelo 65
 
 Base: Ato Conjunto RFB/CGIBS nº 12/2026, Capítulo III, arts. 17 a 22.
-Voltar ao [índice](../README.md).
+Voltar ao [índice](../).
 
 ## O que é
 

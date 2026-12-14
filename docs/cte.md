@@ -1,7 +1,7 @@
 # CT-e — Conhecimento de Transporte Eletrônico, modelo 57
 
 Base: Ato Conjunto RFB/CGIBS nº 12/2026, Capítulo V, arts. 41 a 61.
-Voltar ao [índice](../README.md).
+Voltar ao [índice](../).
 
 ## O que é
 

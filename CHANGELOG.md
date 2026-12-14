@@ -3,6 +3,24 @@
 Todas as alterações relevantes deste manual são registradas aqui, da mais
 recente para a mais antiga. Voltar ao [índice](README.md).
 
+## 14/12/2026 — Melhorias web (modern-web-guidance)
+
+- Páginas `docs/`: `_config.yml` com `lang: pt-BR` e título do site;
+  layout próprio sobre o primer com um só `<h1>`, landmarks
+  (`header/main/footer`), skip-link, favicon, `color-scheme: light`,
+  `prefers-reduced-motion`, foco visível e `anchor-js` com `defer`.
+  Script leve adiciona `caption`, `scope="col"` e rolagem por teclado
+  às tabelas (o kramdown do Jekyll não os emite).
+- Página inicial: `aria-pressed` nos seletores de seção/capítulo/caso,
+  `aria-expanded` no acordeão "Como corrigir", ícones decorativos com
+  `aria-hidden`, busca com `type="search"` + `<label for/id>`, skip-link
+  para o `<main id="conteudo">`, título da aba atualizado por capítulo,
+  tabela comparativa com `caption`, `scope="col"` e wrapper rolável
+  por teclado, botão dourado com contraste AA (`--gold-soft`) e logo
+  do rodapé com dimensões + `loading="lazy"`.
+- Links "voltar ao índice" dos capítulos apontam para a raiz do site,
+  não para o Markdown cru.
+
 ## 14/12/2026 — Auditoria contra o texto do Ato nº 12
 
 - Página inicial: "Ciência da Emissão" (não "da Operação"); ressalva de

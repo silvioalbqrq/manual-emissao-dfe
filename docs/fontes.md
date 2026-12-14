@@ -1,6 +1,6 @@
 # Fontes consultadas
 
-Consulta realizada em **14/12/2026**. Volte ao [índice](../README.md).
+Consulta realizada em **14/12/2026**. Volte ao [índice](../).
 
 ## Fontes oficiais
 

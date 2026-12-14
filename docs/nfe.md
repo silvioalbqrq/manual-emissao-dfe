@@ -1,7 +1,7 @@
 # NF-e — Nota Fiscal Eletrônica, modelo 55
 
 Base: Ato Conjunto RFB/CGIBS nº 12/2026, Capítulo II, arts. 2º a 16.
-Voltar ao [índice](../README.md).
+Voltar ao [índice](../).
 
 ## O que é
 

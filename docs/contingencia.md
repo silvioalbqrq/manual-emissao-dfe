@@ -1,6 +1,6 @@
 # Contingência — quando o autorizador ou a internet caem
 
-Voltar ao [índice](../README.md).
+Voltar ao [índice](../).
 
 ## De onde vem cada regra
 

@@ -1,6 +1,6 @@
 # Correções, cancelamentos e substituições — tabela comparativa
 
-Base: Ato Conjunto RFB/CGIBS nº 12/2026. Volte ao [índice](../README.md)
+Base: Ato Conjunto RFB/CGIBS nº 12/2026. Volte ao [índice](../)
 para o contexto de vigência.
 
 > **Atenção aos prazos de cancelamento:** os prazos uniformizados abaixo
