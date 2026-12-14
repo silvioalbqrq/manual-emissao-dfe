@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 96">
+  <g transform="translate(8 16)">
+    <rect x="2" y="2" width="60" height="60" rx="14" fill="#123d2c"/>
+    <path d="M23 11h14l8 8v30a4 4 0 0 1-4 4H23a4 4 0 0 1-4-4V15a4 4 0 0 1 4-4z" fill="#fbf7ec"/>
+    <path d="M37 11l8 8h-8z" fill="#cbbfa3"/>
+    <rect x="24" y="24" width="16" height="3" rx="1.5" fill="#123d2c" opacity=".7"/>
+    <rect x="24" y="30" width="16" height="3" rx="1.5" fill="#123d2c" opacity=".7"/>
+    <rect x="24" y="36" width="10" height="3" rx="1.5" fill="#123d2c" opacity=".7"/>
+    <polyline points="25,46 30,51 40,40" fill="none" stroke="#8a5c00" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="88" y="46" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#123d2c">Manual de Emissão de DFe</text>
+  <text x="89" y="72" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="3" fill="#5f6a60">IBS · CBS — REFORMA TRIBUTÁRIA</text>
+</svg>

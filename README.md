@@ -136,6 +136,9 @@ Capítulos do Ato nº 12 usados neste manual:
   nem qualquer dado pessoal na issue ou em exemplo.
 - Correção aceita entra com registro no [histórico de
   alterações](CHANGELOG.md), com a data.
+- Mudança no site interativo (`index.html`, bundle minificado sem fonte React
+  neste repo): editar `docs/` **e** o objeto de capítulos no bundle, e rodar
+  `node teste-sintaxe.js` antes do push.
 
 ## Licença
 
