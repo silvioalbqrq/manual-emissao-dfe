@@ -44,6 +44,8 @@ Não emitir NFC-e nas operações com bens materiais:
   - na venda **não presencial**, informando também o endereço do
     destinatário — inclusive na compra no estabelecimento para entrega em
     endereço informado pelo adquirente (art. 19, § 3º).
+- Para adquirente **sem inscrição no CPF**, a documentação técnica
+  especifica qual documento informar (art. 19, § 2º).
 - Indicar a **forma de pagamento** utilizada.
 - Identificar o **Município da operação**, inclusive fora do estabelecimento
   fixo, em exposição ou feira.

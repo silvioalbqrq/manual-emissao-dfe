@@ -18,14 +18,39 @@ Regra central (art. 3º):
 
 - **Antes da saída real ou simbólica dos bens**, pelo fornecedor; pelo
   titular, nas transferências entre estabelecimentos; pelo remetente, no
-  trânsito promovido por sujeito passivo; e pelo adquirente de óleo
+  trânsito promovido por sujeito passivo ou pelas pessoas referidas nos
+  arts. 115, VI, dos regulamentos da CBS/IBS (ressalvada a DC-e do
+  Capítulo XIII do Ato); e pelo adquirente de óleo
   lubrificante usado ou contaminado, como rerrefinador ou coletor autorizado.
+- **Energia elétrica não sujeita à NF3e:** pelo fornecedor, na primeira
+  entre a exigibilidade da parcela da contraprestação e o pagamento da
+  obrigação (art. 3º, II).
 - **Na entrada real ou simbólica**, pelo adquirente contribuinte, quando o
-  bem chega desacompanhado de documento fiscal, em certas compras de
-  produtor rural e no excedente de energia elétrica.
+  bem chega desacompanhado de documento fiscal (inclusive por falta da
+  nota de quem devia emitir na saída), em certas compras de
+  produtor rural (abaixo) e no excedente de energia elétrica.
 - **Na importação**, na entrega ou na liberação dos bens, o que ocorrer
-  primeiro, pelo importador ou pelo adquirente de mercadoria entrepostada —
-  em regra, uma NF-e para cada Duimp, referenciando a Duimp (art. 3º, § 1º).
+  primeiro, pelo importador ou pelo adquirente de mercadoria entrepostada.
+  Em regra, uma NF-e para cada Duimp, referenciando a Duimp (art. 3º, § 1º,
+  I e II). Exceções (§ 1º, III a V): mesma Duimp com entregas no mesmo
+  local — NF-e na liberação e uma a cada entrega, referenciando a da
+  liberação; mesma Duimp para mais de um local — uma NF-e por local (e,
+  se a liberação anteceder as entregas, também NF-e na liberação).
+- **Dispensa na importação por pessoa física** (art. 3º, § 2º): fica
+  dispensada a NF-e de importação do importador (Duimp) ou do adquirente
+  (DIR) quando a pessoa física for contribuinte só pela hipótese de
+  importação, ou contribuinte em bens sem relação com sua atividade
+  econômica, não for pessoa do art. 25, IV, VI e VII, dos regulamentos, e
+  a Duimp/DIR trouxer identificação do adquirente, descrição do bem,
+  local da importação, base de cálculo e valor de CBS/IBS.
+- **Compra de produtor rural com nota do adquirente** (art. 3º, § 3º):
+  o adquirente emite na entrada quando o produtor rural **contribuinte**
+  estiver no mesmo Estado e a quantidade/valor/descrição dependerem de
+  pesagem, medição, classificação ou avaliação dele após a saída; ou
+  quando o produtor rural **não contribuinte** estiver no mesmo Estado,
+  em qualquer hipótese. A nota registra a entrada com quantidade/valor
+  apurados pelo adquirente, referencia a NF-e do produtor rural e sai
+  **sem destaque** de CBS/IBS, com classificação que a exclui da apuração.
 - **Arquivos digitais:** no momento da instituição, transferência, cessão,
   concessão, licenciamento ou disponibilização.
 - **Transporte de bens próprios:** a NF-e registra o trânsito quando o
@@ -50,6 +75,7 @@ tipo de erro:
 | Devolução, quando o adquirente emite NF-e | NF-e de débito | Adquirente | 6º, II, e 9º, § 1º |
 | Devolução, quando o adquirente não emite NF-e | NF-e de crédito no valor devolvido | Fornecedor | 9º |
 | Perda de bem do estoque (perecimento, deterioração, roubo, furto, extravio) ou roubo/furto de bem do imobilizado que gerou crédito | NF-e de débito, emitente e destinatário sendo a própria empresa | Quem adquiriu o bem | 6º, I |
+| Crédito presumido de IBS sobre o saldo devedor na Zona Franca de Manaus | NF-e de crédito | Fornecedor | 7º, III |
 
 Detalhes que pegam:
 
@@ -68,6 +94,45 @@ Detalhes que pegam:
 - A NF-e de crédito de cancelamento ou devolução deve informar o
   destinatário, a NF-e original e, no parcial, quantidade e valor exatos
   (arts. 8º, § 3º, e 9º, § 2º).
+- **Aceite também na NF-e de não contribuinte:** o procedimento do art.
+  10, § 2º, aplica-se à NF-e emitida por não contribuinte em operação que
+  gere crédito ao adquirente (art. 10, § 3º).
+- **NF-e de débito por perda (art. 6º, §§ 1º a 3º):** uma nota por NF-e
+  de aquisição corrigida; no roubo/furto de imobilizado, o débito é
+  proporcional à vida útil restante e à taxa de depreciação dos Anexos I
+  dos regulamentos. Os valores de CBS/IBS da aquisição vão discriminados
+  e cada item referencia o documento da aquisição (inclusive NFS-e de
+  serviços incorporados ao custo, indicada nas informações
+  complementares); sem identificação direta, observar o art. 48, § 2º,
+  dos regulamentos.
+
+## Produtor rural: valor aproximado e regras transitórias
+
+**Valor aproximado (art. 4º):** se na saída o produtor rural não conhece
+quantidade, valor ou descrição (operação dependente de aferição da
+quantidade ou classificação pelo adquirente), a NF-e pode sair com
+valores aproximados — obrigatórias depois a NF-e complementar (art. 5º)
+e a de crédito de redução (art. 7º, IV).
+
+**Transitórias** — dependem da regra estadual vigente em **31/10/2026**,
+só para operações no território do respectivo Estado:
+
+- **Dispensa até 31/12/2028** (art. 13): se o Estado dispensava o produtor
+  rural **não contribuinte** de emitir na saída e exigia a nota do
+  adquirente na entrada, segue dispensada a do produtor não contribuinte
+  — e o evento Solicitação de Apropriação de Crédito Presumido
+  (art. 12, II, "g") é registrado na NF-e do adquirente.
+- **Dispensa até 31/12/2028** (art. 14): se o Estado não exigia a nota do
+  adquirente na entrada e exigia a do produtor rural na saída, segue
+  dispensada a do adquirente.
+- **Emissão consolidada até 31/12/2027** (arts. 15 e 16): onde o Estado
+  autorizava consolidar (na saída, pelo produtor rural; ou na entrada,
+  pelo adquirente), vale até 31/12/2027, com no mínimo uma NF-e por
+  mês-calendário, emitida até o **quinto dia do mês subsequente**
+  indicando o último dia do período em "data da emissão" e "data da
+  entrada". É vedado consolidar fornecimentos/aquisições de Municípios
+  de origem ou destino diferentes — e, na nota de entrada, também de
+  fornecedores diferentes.
 
 ## Carta de correção eletrônica (CC-e)
 
@@ -134,12 +199,17 @@ correção é por substituição (art. 29 do Ato nº 12).
 
 ## Eventos relevantes (art. 12)
 
-Do **emitente**, entre outros: Cancelamento; Comprovante de Entrega e seu
-cancelamento; Insucesso na Entrega e seu cancelamento; Conciliação
-Financeira e Vinculação da Transação de Pagamento (e respectivos
-cancelamentos); Perecimento, Perda, Roubo ou Furto durante o transporte
-contratado pelo fornecedor; Fornecimento Não Realizado com Pagamento
-Antecipado; Atualização da Data de Previsão de Entrega.
+Do **emitente**, entre outros (art. 12, I): Cancelamento; Comprovante de
+Entrega e seu cancelamento; Insucesso na Entrega da NF-e e seu
+cancelamento; Conciliação Financeira e seu cancelamento; **Informação de
+Efetivo Pagamento Integral para Liberar Crédito Presumido do
+Destinatário** ("h"); Perecimento, Perda, Roubo ou Furto durante o
+transporte contratado pelo fornecedor ("i"); Fornecimento Não Realizado
+com Pagamento Antecipado ("j"); **Importação em ALC/ZFM Não Convertida
+em Isenção** ("k"); **Não Internamento em Área Incentivada** ("l", IBS
+que seria devido sem a redução a zero, em 120 dias da emissão);
+Vinculação da Transação de Pagamento e seu cancelamento ("m"/"n");
+Atualização da Data de Previsão de Entrega ("o").
 
 Do **destinatário** (manifestação):
 
@@ -153,14 +223,35 @@ Do **destinatário** (manifestação):
   conhecimento (art. 12, II, "d").
 - **Aceite de Débito na Apuração por Emissão de Nota de Crédito**
   (art. 12, II, "k") — ver "Como corrigir".
-- Solicitações de apropriação de crédito (bens e serviços que dependem da
-  atividade do destinatário, combustível, crédito presumido), Imobilização
-  de Item e eventos de área incentivada, entre outros.
+- Solicitações de apropriação de crédito: bens/serviços que dependem da
+  atividade do destinatário ("e"), combustível ("f") e crédito presumido
+  ("g" — ressalvado o registro na nota de entrada do art. 13,
+  parágrafo único); Manifestação sobre pedido de transferência de
+  crédito de IBS e de CBS em sucessão ("h"/"i"); **Imobilização de Item**
+  ("j").
+- Transporte contratado pelo adquirente: **Perecimento, Perda, Roubo ou
+  Furto** ("l").
+- Área incentivada: Declaração de IBS Devido na Entrada ("m");
+  Solicitação de Apropriação de Crédito Presumido do IBS de Área
+  Incentivada ("n"); Estorno desse presumido na revenda/transferência
+  para fora da área ("o"); e Solicitação de Apropriação de Crédito
+  Presumido do IBS pela indústria da ZFM sobre bem intermediário ("p").
 
-Há ainda eventos do transportador (Ator Interessado na NF-e), de
-cancelamento de evento pelo autor e da administração pública (vistoria e
-internamento Suframa, manifestação do fisco, documento fiscal inidôneo,
-alertas de simulação etc.).
+Há ainda o evento do transportador (**Ator Interessado na NF-e**,
+inciso III), o **Cancelamento de Evento** pelo respectivo autor
+(inciso IV) e os da administração pública (inciso V: Vistoria, Não
+Internamento, Internamento e Desinternamento Suframa — prazos de 120
+dias, 5 anos para desinternar —, Apresentação (60 dias) e Conclusão do
+Desembaraço Fiscal em Área Incentivada, Documento Fiscal Inidôneo e seu
+cancelamento, Manifestação do Fisco, alertas de simulação/mercadoria sem
+origem e seus cancelamentos, Aviso de Irregularidade, Visto Eletrônico
+do Fisco e Registro de Passagem). Por fim, o inciso VI traz as
+**marcações automáticas** propagadas de CT-e/MDF-e (autorizado/cancelado,
+comprovante/insucesso do CT-e, registro de passagem, averbação de
+exportação, NF-e referenciada em outra NF-e) e o inciso VII, os eventos
+das instituições financeiras/registradoras sobre a FAT-e na PLAC
+(Consulta FAT-e, Recebível em Avaliação, cessão/transferência de parcela
+e envio para cobrança judicial).
 
 ## Documento auxiliar — DANFE
 

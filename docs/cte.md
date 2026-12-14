@@ -13,7 +13,10 @@ Papéis definidos no art. 42: transportador (quem se obriga a transportar
 mediante contraprestação), remetente (quem promove a saída inicial da
 carga), destinatário (a quem a carga se destina), adquirente (quem paga
 pelo serviço, inclusive por conta e ordem de terceiro), expedidor e
-recebedor, além das figuras da subcontratação e do redespacho.
+recebedor, além das figuras da subcontratação e do redespacho. **Veículo
+próprio** (inciso X): o de propriedade do possuidor (CRLV ou equivalente)
+ou sob posse contínua com poderes inerentes à propriedade. As definições
+do art. 42 **não se aplicam** à Seção V (dutoviário).
 
 ## Quem emite e quando
 
@@ -26,7 +29,12 @@ recebedor, além das figuras da subcontratação e do redespacho.
   vinculado; quando há **múltiplos adquirentes, remetentes ou
   destinatários**; e no transporte realizado por **TAC ou MEI** (art. 44).
 - Remetente e destinatário do CT-e devem ser os mesmos do documento fiscal
-  da mercadoria transportada, salvo as exceções expressas (art. 45).
+  da mercadoria transportada (art. 45), exceto: CT-e Simplificado
+  (art. 47, parágrafo único — informa Municípios de início/término de
+  cada fornecimento e dispensa remetente/destinatário); CT-e do trecho
+  no multimodal (art. 48, § 2º); redespacho intermediário com expedidor/
+  recebedor transportadores de carga não própria (art. 53); e transporte
+  dutoviário de gás natural (Seção V).
 - **Subcontratação:** quem subcontrata emite o CT-e do trajeto integral; o
   subcontratado emite o seu, referenciando o do subcontratante (arts. 49 e
   50). **Redespacho:** quem contrata emite para todo o trajeto antes do
@@ -38,7 +46,16 @@ recebedor, além das figuras da subcontratação e do redespacho.
   NF-e, com início em um mesmo Estado, término em um mesmo Estado e mesmo
   código de classificação tributária (arts. 46 e 47).
 - **CT-e Multimodal:** o Operador de Transporte Multimodal emite pelo valor
-  total, sem dispensar o CT-e de quem executa cada trecho (art. 48).
+  total, sem dispensar o CT-e de quem executa cada trecho (art. 48). No
+  CT-e do trecho (§ 2º), referencia-se o Multimodal no lugar dos dados
+  dos documentos da carga, dispensando remetente/destinatário.
+- **Dutoviário de gás natural** (arts. 59 e 60): um CT-e para o adquirente
+  da capacidade de entrada (local da operação = Município do
+  estabelecimento principal do transportador) e outro para o da saída
+  (local = Município do estabelecimento principal do adquirente da
+  saída) — ainda que seja a mesma pessoa ou contrato ponto a ponto.
+  Emissão até o 5º dia do mês subsequente ao transporte, referenciando
+  início e fim.
 
 ## Como corrigir
 
@@ -148,8 +165,17 @@ do CT-e e seu cancelamento; Insucesso na Entrega do CT-e e seu
 cancelamento; Vinculação da Transação de Pagamento e seu cancelamento.
 
 Do adquirente: **Prestação de Serviço em Desacordo com o Informado no
-CT-e** e o cancelamento desse evento — é o evento que destrava o CT-e
-substituto para redução de valor e troca de adquirente (art. 55).
+CT-e** e o seu cancelamento — é o evento que destrava o CT-e
+substituto para redução de valor e troca de adquirente (art. 55); e
+**Solicitação de Apropriação de Crédito Presumido** (inciso II, "c"),
+na aquisição de serviço de TAC não contribuinte ou MEI.
+
+Da administração pública: Manifestação do Fisco e Registro de Passagem
+(via MDF-e). E as **marcações automáticas** do autorizador (inciso IV):
+Autorizado CT-e de Substituição; Autorizado/Cancelado CT-e Complementar;
+MDF-e Autorizado/Cancelado no CT-e; Registro de Passagem e seu
+cancelamento; Registro de Passagem Automático; e Autorizado CT-e com
+Serviço Vinculado ao Multimodal.
 
 ## Documento auxiliar — DACTE
 

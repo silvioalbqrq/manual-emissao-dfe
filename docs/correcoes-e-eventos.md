@@ -16,7 +16,7 @@ para o contexto de vigência.
 
 | Documento | Existe substituto? | Como corrige erro de valor/tributo | Cancelamento (prazo a partir de 01/01/2028) | Condição do cancelamento |
 |---|---|---|---|---|
-| **NF-e (55)** — arts. 2º a 16 | Não | A maior: NF-e complementar (art. 5º). A menor: NF-e de crédito (art. 10). Devolução: NF-e de débito do adquirente emitente ou NF-e de crédito do fornecedor (arts. 6º e 9º). Cancelamento fora do prazo: NF-e de crédito (art. 8º) | 24 horas da autorização (art. 12, I, "a") | Operação não ocorrida e sem vinculação a duplicata escritural |
+| **NF-e (55)** — arts. 2º a 16 | Não | Valor/tributo **a menor** na NF-e: NF-e complementar (art. 5º). Tributo destacado **a maior** ou redução de valores/quantidades: NF-e de crédito (art. 10), uma por nota corrigida. Devolução: NF-e de débito do adquirente emitente ou NF-e de crédito do fornecedor (arts. 6º e 9º). Cancelamento fora do prazo: NF-e de crédito (art. 8º) | 24 horas da autorização (art. 12, I, "a") | Operação não ocorrida e sem vinculação a duplicata escritural |
 | **NFC-e (65)** — arts. 17 a 22 | Não | Sem documento de correção próprio no Ato nº 12; erro imediato se resolve pelo cancelamento no prazo. Operação vedada em NFC-e (art. 17, § 2º) pede o documento correto, não correção da NFC-e | 30 minutos da autorização (art. 21, I); 168 horas na contingência sem resposta com outra NFC-e da mesma operação (art. 22) | Operação não ocorrida |
 | **NFS-e** — arts. 23 a 40 | Sim | Substituição: nova DPS, nova NFS-e e evento automático de Cancelamento por Substituição (arts. 29 e 39, XI) | Até o 5º dia do mês seguinte ao da emissão (art. 39, I) | Fornecimento não ocorrido |
 | **CT-e (57)** — arts. 41 a 61 | Sim, uma única vez; substituto não cancela (art. 57) | Redução de valor, troca de adquirente ou dado sem efeito tributário: CT-e substituto (arts. 54 a 57). Acréscimo de valor ou ajuste a maior: CT-e complementar (art. 58), vedado para o Simplificado | 168 horas da autorização (art. 61, I, "a") | Transporte não iniciado |
@@ -51,7 +51,20 @@ para o contexto de vigência.
 - Documento auxiliar disponível ao adquirente em meio eletrônico ou
   impresso; impresso na contingência ou a pedido (art. 205).
 - Ajustes de débito e de crédito na apuração assistida são registrados por
-  NF-e ou NFS-e (arts. 198 a 202).
+  NF-e ou NFS-e (arts. 198 a 202): **débito** — anulação de crédito em
+  operação imune/isenta que veda a manutenção (até o último dia útil do
+  mês seguinte ao período, emitente = destinatário, art. 199),
+  transferência na sucessão (sucedida emite, art. 200) e do cooperado à
+  cooperativa (art. 201); **crédito** — sucessão com sucedida baixada ou
+  inapta (sucessora emite, art. 202).
+- A obrigação de emitir vale inclusive em imunidade, isenção, alíquota
+  zero ou suspensão, para os não contribuintes dos regulamentos e nas
+  doações sem contraprestação — observadas datas/dispensas de ato
+  conjunto específico (art. 203).
+- Compras governamentais: fornecimento à administração direta, autarquias
+  e fundações públicas exige documentos distintos para o fornecimento e
+  para o pagamento, com referência cruzada — regra que **não** se aplica
+  ao MDF-e (art. 206).
 
 ## Roteiro rápido diante de um erro
 

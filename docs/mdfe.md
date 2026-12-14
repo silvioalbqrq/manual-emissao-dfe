@@ -84,9 +84,12 @@ daqueles capítulos.
 - **Esse prazo só produz efeitos a partir de 01/01/2028** (art. 208, VII).
   Até 31/12/2027, seguir o prazo atualmente praticado; o Ato nº 12 não fixa
   o prazo do período intermediário.
-- Evento **Encerramento**: registrado ao término do último descarregamento
-  descrito no MDF-e e nas hipóteses do art. 79, I a IV (e nas demais
-  hipóteses do art. 83). O encerramento **impede o cancelamento dos
+- Evento **Encerramento** (art. 83): ao término do último descarregamento;
+  nas hipóteses do art. 79, I a IV (transbordo, redespacho/subcontratação,
+  troca de veículo/contêiner, retenção parcial); na inclusão de novos
+  bens (art. 79, V) **destinados ao mesmo Estado** de descarregamento; e
+  na inclusão de novos documentos (art. 79, VI) quando houver documento
+  vinculado ao MDF-e. O encerramento **impede o cancelamento dos
   documentos fiscais vinculados** ao MDF-e (art. 83, § 1º) — encerrar antes
   da hora trava a correção dos documentos da viagem.
 - Se o emitente não encerrar, o transportador declarado no MDF-e pode
@@ -105,9 +108,11 @@ alteração (frete com TAC-agregado ou equiparado).
 Do adquirente do serviço: **Confirmação do Serviço de Transporte**.
 
 Da administração pública: Encerramento do Fisco e Registro de Passagem.
-Do ambiente autorizador: Registro de Passagem Automático. Há ainda eventos
-de instituições financeiras e registradoras de recebíveis sobre ônus e
-gravame de direitos creditórios vinculados ao MDF-e.
+Do ambiente autorizador: Registro de Passagem Automático. E os eventos
+das instituições financeiras/registradoras (inciso IV): Registro de
+Cessão Ônus Gravame de DF-e e seu cancelamento; Pagamento Total de DF-e
+e seu cancelamento; Baixa de Ativo Financeiro em Garantia e seu
+cancelamento — ônus/gravame e direitos creditórios vinculados ao MDF-e.
 
 ## Documento auxiliar — DAMDFE
 

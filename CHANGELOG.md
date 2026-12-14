@@ -3,6 +3,25 @@
 Todas as alterações relevantes deste manual são registradas aqui, da mais
 recente para a mais antiga. Voltar ao [índice](README.md).
 
+## 14/12/2026 — Auditoria contra o texto do Ato nº 12
+
+- Página inicial: "Ciência da Emissão" (não "da Operação"); ressalva de
+  que os prazos de cancelamento só produzem efeitos a partir de
+  01/01/2028 repetida nos cards de NF-e, NFC-e e NFS-e, no comparativo
+  e no decisor; redação do Aceite de Débito ajustada ao art. 10, § 2º.
+- NF-e: detalhados o art. 3º, II (energia), §§ 1º a 3º (Duimp, dispensa
+  da pessoa física e nota do adquirente na compra de produtor rural),
+  arts. 6º, §§ 2º–3º, 7º, III, 10, § 3º e 13 a 16 (transitórias do
+  produtor rural), e a lista de eventos do art. 12 (inclusive FAT-e/PLAC).
+- NFS-e: detalhados arts. 26, 27, §§ 2º–3º, 31, 33 a 38 e os ajustes dos
+  arts. 198 a 202.
+- CT-e: veículo próprio (art. 42, X), exceções do art. 45, art. 48, § 2º,
+  dutoviário (arts. 59–60) e eventos do art. 61, II, "c", e IV.
+- NFC-e: adquirente sem CPF (art. 19, § 2º). MDF-e: encerramento do
+  art. 83, III–IV, e eventos financeiros do art. 82, IV.
+- Correções: rótulos da linha da NF-e na tabela comparativa e regras
+  comuns arts. 203 e 206.
+
 ## 14/12/2026 — Complemento
 
 - Carta de correção eletrônica (CC-e): seção nos capítulos da NF-e e do

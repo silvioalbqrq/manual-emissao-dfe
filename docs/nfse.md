@@ -31,8 +31,24 @@ obrigação acessória é a emissão da NFS-e (art. 24).
   pessoa física adquirente fora da sua atividade econômica fica dispensada
   (art. 25, §§ 1º e 2º).
 - Há hipóteses específicas em que operações de regimes específicos também
-  vão de NFS-e (art. 26), inclusive para optante pelo Simples Nacional e
-  MEI fora das hipóteses de DeRE obrigatória.
+  vão de NFS-e (art. 26):
+  - pelo fornecedor que, entre as operações dos regimes de serviços
+    financeiros, planos de saúde e concursos de prognósticos, só realize:
+    assessoria de investimento e/ou consultoria de valores mobiliários
+    (art. 269, III, dos regulamentos); intermediação de consórcios,
+    seguros, resseguros, previdência complementar ou capitalização
+    (art. 269, XV); ou intermediação de planos de assistência à saúde
+    (art. 340). As administradoras de benefícios ficam fora dessa
+    hipótese: registram na DeRE (§ 2º);
+  - pelo correspondente registrado no BCB, nas receitas próprias de
+    atendimento a clientes/usuários por conta da instituição contratante
+    (arts. 270, § 1º, X, e § 2º, V);
+  - nas operações do art. 163 realizadas por optante pelo Simples
+    Nacional (exceto quando a DeRE é obrigatória, art. 163, § 2º), MEI,
+    pessoa física (salvo nos serviços do art. 163, I, nas condições do
+    art. 270, § 2º, VI — aí DeRE com inscrição no CNPJ) ou importador.
+    Quem, além dessas, fizer outras operações dos regimes do art. 163
+    registra **todas** na DeRE (§ 1º).
 
 A **data de competência** (campo próprio da NFS-e) depende da operação
 (art. 27):
@@ -45,6 +61,12 @@ A **data de competência** (campo próprio da NFS-e) depende da operação
 | Transporte intramunicipal | Início do transporte |
 | Bem imaterial/direito | Instituição, transferência, cessão, concessão, licenciamento ou disponibilização |
 | Demais casos | Término do fornecimento |
+
+- **Taxa condominial:** segue a regra de cada pagamento (inciso I),
+  ressalvada a consolidação do art. 34, parágrafo único (art. 27, § 2º).
+- **Fornecimento não oneroso** nas operações do inciso I: DPS até o
+  **quinto dia do mês subsequente**, com competência no último dia do
+  mês do fornecimento (art. 27, § 3º).
 
 Em impossibilidade técnica de conexão com o emissor, reconhecida e
 divulgada pela RFB e pelo CGIBS, a DPS pode ser transmitida até o sétimo
@@ -79,7 +101,20 @@ errou, substitui.
 
 Regras vizinhas que afetam o valor: repasses a terceiros e reembolsos
 entram como **ajustes da base de cálculo na DPS**, com documentação
-comprobatória indicada, e a NFS-e sai pelo valor total (arts. 36 a 38).
+comprobatória indicada, e a NFS-e sai pelo valor total (arts. 36 a 38):
+
+- **Repasse — corretor de imóvel a outro corretor** (art. 36, § 1º, I):
+  o ajuste só vale com a NFS-e do corretor beneficiário (a comprovação)
+  e coincidência exata de valor entre ela e o ajuste da DPS (§ 2º).
+- **Repasse — agência de turismo** (§ 1º, II): comprovação é o documento
+  do fornecedor intermediado ou, no serviço prestado no exterior por
+  quem não emite documento, a própria DPS da agência (§ 3º).
+- **Reembolso** (art. 37): valores por conta e ordem ou em nome de
+  terceiro — inclusive agência de propaganda/publicidade em produção
+  externa e mídia — só com documento fiscal emitido em nome do terceiro.
+- A comprovação indicada na DPS deve permitir identificar o documento,
+  vinculá-lo à operação, apurar total e valor do ajuste e identificar
+  fornecedor e terceiro (art. 38).
 
 ## Cancelamento
 
@@ -107,14 +142,30 @@ comprobatória indicada, e a NFS-e sai pelo valor total (arts. 36 a 38).
 
 ## Particularidades
 
-- **Condomínio edilício:** regras próprias nos arts. 33 a 35, com dispensa
-  transitória até 31/12/2028 para a hipótese do art. 34, II (art. 40).
+- **Condomínio edilício:** arts. 33 a 35 conforme o enquadramento nos
+  arts. 25, § 4º, I ou II, dos regulamentos — sempre DPS nas operações
+  com terceiros de emissão obrigatória; na taxa condominial, o do
+  inciso I (art. 33) emite; o do inciso II (art. 34) emite **sem destaque**
+  de CBS/IBS, podendo consolidar por período de apuração até o 5º dia do
+  mês seguinte (competência no último dia do mês). Condomínio **não
+  contribuinte** é dispensado (art. 35). Dispensa transitória até
+  31/12/2028 para o art. 34, II (art. 40).
 - **Transporte público coletivo urbano:** DPS consolidada ao final do ciclo
   diário de viagens (art. 32).
 - **Locação de imóvel em copropriedade:** cada coproprietário transmite a
-  DPS da sua parcela (arts. 30 e 31).
-- **Ajustes na apuração:** a NFS-e também registra ajustes de débito e de
-  crédito de IBS/CBS (arts. 198 a 202), sempre pelo emissor nacional.
+  DPS da sua parcela, proporcional ao percentual, indicando o total
+  (art. 30). Uma única DPS para várias unidades só com mesmo fornecedor,
+  mesma data de pagamento, mesmo adquirente, imóveis no mesmo Município
+  e mesmo percentual de copropriedade — individualizando cada unidade
+  (art. 31).
+- **Ajustes na apuração** (arts. 198 a 202, sempre pelo emissor nacional —
+  art. 28, § 2º, IV): **débito** na anulação de crédito por operação
+  imune/isenta que veda a manutenção (documento até o último dia útil do
+  mês seguinte ao período, emitente = destinatário, art. 199), na
+  transferência em sucessão (sucedida emite indicando a sucessora,
+  art. 200) e do cooperado à cooperativa (cooperado emite, art. 201);
+  **crédito** na sucessão quando a sucedida está baixada/inapta
+  (sucessora emite, sucedida como destinatária, art. 202).
 
 ## Documento auxiliar — DANFSE
 
