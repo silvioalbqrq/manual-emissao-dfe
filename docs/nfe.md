@@ -69,6 +69,55 @@ Detalhes que pegam:
   destinatário, a NF-e original e, no parcial, quantidade e valor exatos
   (arts. 8º, § 3º, e 9º, § 2º).
 
+## Carta de correção eletrônica (CC-e)
+
+A CC-e **não é criação do Ato nº 12**: o texto integral do ato não menciona
+"carta de correção" nem "CC-e". É regra vigente do **Ajuste SINIEF nº 07/05,
+cláusula décima quarta-A** (e do leiaute do MOC), que continua valendo ao
+lado das correções do Ato nº 12.
+
+Depois da Autorização de Uso, o emitente pode sanar erro em campo específico
+da NF-e por evento de CC-e transmitido à administração tributária da sua
+unidade federada, assinado digitalmente e no leiaute do MOC (cláusula décima
+quarta-A, § 1º). A CC-e não altera o XML original, não gera número novo e
+não é documento substituto — a NF-e continua sem substituta. Carta de
+correção em papel é vedada (§ 7º), e o protocolo de recepção **não valida o
+conteúdo** da correção (§ 6º): registrar uma CC-e fora dos limites abaixo
+não regulariza o erro.
+
+**O que a CC-e não corrige** (cláusula décima quarta-A, incisos I a V):
+
+1. variáveis que determinam o valor do imposto — base de cálculo, alíquota,
+   diferença de preço, **quantidade**, valor da operação ou da prestação;
+2. dado cadastral que implique **mudança do remetente ou do destinatário**;
+3. **data de emissão ou de saída**;
+4. campos da NF-e de exportação informados na Declaração Única de Exportação
+   (DU-E); e
+5. inclusão ou alteração de **parcelas de vendas a prazo**.
+
+Fora dessas vedações, a CC-e serve para o erro de campo que não mexe em
+valor, tributo, quantidade, partes nem data — por exemplo, dado de
+transporte ou informação complementar digitada errada, sem trocar o
+destinatário. Havendo mais de uma CC-e para a mesma NF-e, a última deve
+**consolidar todas as informações já retificadas** (§ 4º).
+
+Prazo e quantidade: a cláusula décima quarta-A **não fixa prazo** para a
+CC-e. O limite de cartas por documento é regra de leiaute do MOC
+(sequencial do evento); não foi conferido no MOC oficial nesta rodada —
+confirmar no emissor antes de contar com um número máximo. Não aplicar por
+conta própria o antigo prazo de 720 horas que ainda circula em materiais
+desatualizados.
+
+Relação com o Ato nº 12: erro de valor, tributo ou quantidade não é caso de
+CC-e, e sim dos documentos da seção "Como corrigir" — NF-e complementar
+(art. 5º), NF-e de crédito (arts. 8º a 10) ou NF-e de débito (art. 6º),
+conforme o caso. A CC-e também não registra ajuste de IBS/CBS na apuração.
+Efeito sobre o cancelamento: diferente do CT-e, o Ajuste SINIEF nº 07/05
+não traz vedação expressa de cancelar NF-e que tenha CC-e; o cancelamento
+segue as condições próprias da seção seguinte. Para a NFC-e (modelo 65) a
+carta de correção é vedada, e a NFS-e nacional não tem CC-e — nela, a
+correção é por substituição (art. 29 do Ato nº 12).
+
 ## Cancelamento
 
 - Evento **Cancelamento** pelo emitente: em até **24 horas da autorização
@@ -112,6 +161,17 @@ Há ainda eventos do transportador (Ator Interessado na NF-e), de
 cancelamento de evento pelo autor e da administração pública (vistoria e
 internamento Suframa, manifestação do fisco, documento fiscal inidôneo,
 alertas de simulação etc.).
+
+## Documento auxiliar — DANFE
+
+O **DANFE** é a representação auxiliar e simplificada da NF-e: acompanha
+o trânsito da mercadoria, traz a chave de acesso de 44 dígitos para
+consulta e é disponibilizado ao destinatário de forma eletrônica ou
+impressa; impresso, obrigatoriamente, na contingência ou quando o
+adquirente solicitar (regra comum do art. 205 do Ato nº 12). Em regra,
+só transita após a autorização de uso, salvo hipóteses de contingência.
+O DANFE **não é a NF-e nem a substitui**: o documento fiscal é o XML
+autorizado, e imprimir DANFE não regulariza operação sem NF-e.
 
 ## Erros comuns no fechamento do mês
 

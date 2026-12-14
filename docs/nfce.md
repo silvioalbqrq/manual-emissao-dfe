@@ -85,6 +85,16 @@ crédito ou de débito próprias**. Na prática do Ato nº 12:
 Todos registrados pelo emitente: Cancelamento; Conciliação Financeira e
 seu cancelamento; Vinculação da Transação de Pagamento e seu cancelamento.
 
+## Documento auxiliar — DANFE NFC-e
+
+O **DANFE NFC-e** é a representação auxiliar da NFC-e, entregue ao
+consumidor de forma eletrônica ou impressa; impresso, obrigatoriamente,
+na contingência ou quando o adquirente solicitar (regra comum do
+art. 205 do Ato nº 12). Ele traz a chave de acesso para consulta, mas
+**não substitui a NFC-e eletrônica** nem comprova, sozinho, a
+autorização. Documento não fiscal entregue ao consumidor deve trazer
+"NÃO É DOCUMENTO FISCAL" em destaque (art. 20).
+
 ## Erros comuns no fechamento do mês
 
 - Emitir NFC-e de **R$ 200 mil ou mais**, para outro Estado, para o exterior

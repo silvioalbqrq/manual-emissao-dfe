@@ -116,6 +116,15 @@ comprobatória indicada, e a NFS-e sai pelo valor total (arts. 36 a 38).
 - **Ajustes na apuração:** a NFS-e também registra ajustes de débito e de
   crédito de IBS/CBS (arts. 198 a 202), sempre pelo emissor nacional.
 
+## Documento auxiliar — DANFSE
+
+O **DANFSE** é a representação auxiliar da NFS-e, disponibilizada ao
+tomador de forma eletrônica ou impressa; impresso, obrigatoriamente, na
+contingência ou quando o adquirente solicitar (regra comum do art. 205
+do Ato nº 12). Ele facilita a conferência e traz os dados para consulta,
+mas **não substitui a NFS-e eletrônica** gerada a partir da DPS
+(art. 24), nem a DPS é a nota.
+
 ## Erros comuns no fechamento do mês
 
 - Tratar a DPS como se fosse a nota: a obrigação é a NFS-e gerada a partir

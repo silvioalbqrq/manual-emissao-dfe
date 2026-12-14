@@ -1,10 +1,5 @@
 # Manual de emissão de documentos fiscais eletrônicos
 
-> **Site publicado:** a página inicial do GitHub Pages
-> (`https://silvioalbqrq.github.io/manual-emissao-dfe/`) é o site interativo do manual
-> (`index.html`, NF-e, NFC-e, NFS-e, CT-e e MDF-e). Os capítulos completos em
-> Markdown dos cinco documentos continuam em `docs/` neste repositório.
-
 Manual prático de emissão, correção, cancelamento e eventos de cinco documentos
 fiscais eletrônicos no contexto da Reforma Tributária do Consumo (IBS e CBS):
 
@@ -112,7 +107,12 @@ Capítulos do Ato nº 12 usados neste manual:
 4. [CT-e — modelo 57](docs/cte.md)
 5. [MDF-e — modelo 58](docs/mdfe.md)
 6. [Correções, cancelamentos e substituições — tabela comparativa](docs/correcoes-e-eventos.md)
-7. [Fontes consultadas](docs/fontes.md)
+7. [Contingência — autorizador ou internet fora do ar](docs/contingencia.md)
+8. [Calendário de obrigatoriedade do grupo IBS/CBS](docs/calendario-obrigatoriedade.md)
+9. [Guarda e consulta de XML](docs/guarda-e-consulta.md)
+10. [Glossário](docs/glossario.md)
+11. [Fontes consultadas](docs/fontes.md)
+12. [Histórico de alterações](CHANGELOG.md)
 
 ## Como usar este manual
 
@@ -124,6 +124,24 @@ Capítulos do Ato nº 12 usados neste manual:
 4. Antes de cancelar, confira o prazo **e** a condição — e lembre que os
    prazos uniformizados do Ato nº 12 só produzem efeitos em 01/01/2028.
 5. No fechamento do mês, passe pela lista de erros comuns do capítulo.
+
+## Como contribuir
+
+- Abra uma *issue* no repositório descrevendo o erro, a dúvida ou a
+  sugestão, indicando o capítulo e o trecho.
+- Cite sempre o artigo e a fonte oficial (ato, ajuste SINIEF, nota
+  técnica ou portal) que sustenta a correção. Resumo de terceiro, sozinho,
+  não basta para mudar uma regra do manual.
+- Não inclua dados de empresa, cliente, chave de acesso real, XML real
+  nem qualquer dado pessoal na issue ou em exemplo.
+- Correção aceita entra com registro no [histórico de
+  alterações](CHANGELOG.md), com a data.
+
+## Licença
+
+O texto deste manual está sob a licença Creative Commons Atribuição 4.0
+Internacional (CC BY 4.0) — ver [LICENSE](LICENSE). Textos de normas
+oficiais citados seguem o regime próprio dos atos normativos.
 
 ## Ressalvas
 

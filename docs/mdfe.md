@@ -109,6 +109,16 @@ Do ambiente autorizador: Registro de Passagem Automático. Há ainda eventos
 de instituições financeiras e registradoras de recebíveis sobre ônus e
 gravame de direitos creditórios vinculados ao MDF-e.
 
+## Documento auxiliar — DAMDFE
+
+O **DAMDFE** é a representação auxiliar do MDF-e e acompanha a viagem
+para conferência da carga, do veículo e dos documentos vinculados, de
+forma eletrônica ou impressa; impresso, obrigatoriamente, na
+contingência ou quando solicitado (regra comum do art. 205 do Ato
+nº 12). Ele **não substitui o MDF-e eletrônico** nem os CT-e/NF-e
+vinculados: erro no manifesto se corrige por evento ou novo MDF-e, não
+no papel.
+
 ## Erros comuns no fechamento do mês
 
 - Sair com a carga sem MDF-e, ou emitir muito depois do carregamento, fora

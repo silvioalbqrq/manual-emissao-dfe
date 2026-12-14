@@ -78,6 +78,56 @@ do preço do frete) e **ajuste a maior de tributos** (erro de cálculo ou de
 classificação). Referencia um único CT-e. É vedado para o CT-e
 Simplificado.
 
+## Carta de correção eletrônica (CC-e)
+
+A CC-e **não é criação do Ato nº 12**: o texto integral do ato não menciona
+"carta de correção" nem "CC-e". É regra vigente do **Ajuste SINIEF nº 09/07,
+cláusula décima sexta**, observados os limites do art. 58-B do Convênio
+SINIEF nº 06/89, e do leiaute do MOC.
+
+Depois da Autorização de Uso, o emitente pode sanar erro em campo específico
+do CT-e por evento de CC-e transmitido à administração tributária da sua
+unidade federada, assinado digitalmente e no leiaute do MOC (cláusula
+décima sexta, § 1º). A CC-e não altera o XML original e não substitui o
+CT-e. Carta de correção em papel é vedada (§ 8º), o protocolo de recepção
+**não valida o conteúdo** da correção (§ 6º) e o arquivo da CC-e deve ser
+disponibilizado ao tomador do serviço (§ 7º).
+
+**O que a CC-e não corrige** (Convênio SINIEF nº 06/89, art. 58-B):
+
+1. variáveis que determinam o valor do imposto — base de cálculo, alíquota,
+   diferença de preço, **quantidade**, valor da prestação;
+2. dado cadastral que implique **mudança do emitente, do tomador, do
+   remetente ou do destinatário**; e
+3. **data de emissão ou de saída**.
+
+Fora dessas vedações, a CC-e serve para o erro de campo que não mexe em
+valor do frete, tributo, partes nem data. Havendo mais de uma CC-e para o
+mesmo CT-e, a última deve **consolidar todas as informações já retificadas**
+(cláusula décima sexta, § 4º).
+
+Prazo e quantidade: o Ajuste SINIEF nº 09/07 **não fixa prazo** para a CC-e
+— a antiga regra de validação de 30 dias foi retirada por nota técnica do
+Portal do CT-e. O limite de cartas por documento é regra de leiaute do MOC
+(sequencial do evento); não foi conferido no MOC oficial nesta rodada —
+confirmar no emissor antes de contar com um número máximo.
+
+**Efeito sobre o cancelamento:** emitida CC-e para um CT-e, ele **não pode
+mais ser cancelado** (Ajuste SINIEF nº 09/07, cláusula décima quarta, § 7º),
+mesmo que o transporte ainda não tenha começado. Antes de registrar a CC-e,
+conferir se o caso não era de cancelamento e nova emissão.
+
+Relação com o Ato nº 12: redução de valor e troca de adquirente são caso de
+CT-e substituto (arts. 54 a 57, com o evento de desacordo em até 45 dias e
+o substituto em até 60 dias), e acréscimo de valor ou ajuste a maior de
+tributos é caso de CT-e complementar (art. 58) — nenhum dos dois se resolve
+por CC-e, e a CC-e não serve para contornar a janela de 45/60 dias. O
+substituto do Ato nº 12 também alcança modificação de informação sem efeito
+na tributação (art. 54); quando o erro couber nas vedações acima, nenhum
+dos dois caminhos resolve sem conferir a regra do caso concreto. Para a
+NFC-e (modelo 65) a carta de correção é vedada, e a NFS-e nacional não tem
+CC-e — nela, a correção é por substituição (art. 29 do Ato nº 12).
+
 ## Cancelamento
 
 - Evento **Cancelamento** pelo emitente: em até **168 horas da autorização
@@ -100,6 +150,16 @@ cancelamento; Vinculação da Transação de Pagamento e seu cancelamento.
 Do adquirente: **Prestação de Serviço em Desacordo com o Informado no
 CT-e** e o cancelamento desse evento — é o evento que destrava o CT-e
 substituto para redução de valor e troca de adquirente (art. 55).
+
+## Documento auxiliar — DACTE
+
+O **DACTE** é a representação auxiliar do CT-e: acompanha a prestação
+para conferência do transporte e traz a chave de acesso para consulta,
+de forma eletrônica ou impressa; impresso, obrigatoriamente, na
+contingência ou quando solicitado (regra comum do art. 205 do Ato
+nº 12; na contingência off-line, em papel comum com a expressão e o
+código bidimensional próprios — ver [contingência](contingencia.md)).
+O DACTE **não substitui o CT-e eletrônico** autorizado.
 
 ## Erros comuns no fechamento do mês
 
