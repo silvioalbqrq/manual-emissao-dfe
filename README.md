@@ -1,5 +1,10 @@
 # Manual de emissão de documentos fiscais eletrônicos
 
+> **Site publicado:** a página inicial do GitHub Pages
+> (`https://silvioalbqrq.github.io/manual-emissao-dfe/`) é o site interativo do manual
+> (`index.html`, NF-e/NFC-e/NFS-e). Os capítulos completos em Markdown dos cinco
+> documentos continuam em `docs/` neste repositório.
+
 Manual prático de emissão, correção, cancelamento e eventos de cinco documentos
 fiscais eletrônicos no contexto da Reforma Tributária do Consumo (IBS e CBS):
 
