@@ -52,7 +52,8 @@ não foram relidas integralmente para este manual:
 - Ato Conjunto RFB/CGIBS nº 4/2026, alterado pelos nº 7/2026 e
   27/2026 — datas de início da obrigatoriedade do grupo IBS/CBS por
   documento e regime, incluindo o Simples puro com data única de
-  01/03/2027 (atualização de 24/12/2026; ver fontes 22 a 25 abaixo).
+  01/03/2027 (atualização de 24/12/2026; ver a seção “Fontes da
+  atualização de 24/12/2026” abaixo).
 - Lei Complementar nº 116/2003 — Lista de Serviços citada no art. 23 do
   Ato nº 12.
 
