@@ -3,6 +3,27 @@
 Todas as alterações relevantes deste manual são registradas aqui, da mais
 recente para a mais antiga. Voltar ao [índice](README.md).
 
+## 24/12/2026 — Calendário novo: Ato Conjunto nº 27/2026 e Comunicado Conjunto
+
+- Calendário de obrigatoriedade atualizado pelo **Ato Conjunto
+  RFB/CGIBS nº 27, de 22/12/2026** (publicado no CGIBS em 23/12/2026) e
+  pelo **Comunicado Conjunto RFB/CGIBS de 23/12/2026**: Simples Nacional
+  não optante pelo regime regular (Simples puro) com **data única de
+  01/03/2027** para emitir documentos com CBS/IBS — superada a divisão
+  anterior (NFS-e das alíneas “d” a “h” em 01/01/2027) — e alíneas
+  “e”, “f” e “g” do inciso III também em 01/03/2027 no regime regular.
+  Cobrança de CBS/IBS só a partir de 01/03/2027, destaque em teste até
+  28/02/2027 e exceção expressa do Simples puro nesse período.
+- README, capítulo de calendário e fontes revisados e datados
+  (“Atualizado em 24/12/2026” na página inicial, nos capítulos e no
+  README), com links para as análises do
+  [Ato nº 27](https://silvioalbqrq.github.io/ato-rfb-cgibs/atos-conjuntos/ato-conjunto-27.html)
+  e do
+  [Comunicado Conjunto](https://silvioalbqrq.github.io/ato-rfb-cgibs/comunicados/comunicado-conjunto-adiamento-23-12-2026.html).
+- Lacunas mantidas: prazo de cancelamento até 31/12/2027, DAS de
+  janeiro/fevereiro de 2027, `regApIBSCBSSN`/`cAtvSN`, Release 4 da
+  NT 009, MEI e data do DOU do Ato nº 27.
+
 ## 14/12/2026 — Melhorias web (modern-web-guidance)
 
 - Páginas `docs/`: `_config.yml` com `lang: pt-BR` e título do site;

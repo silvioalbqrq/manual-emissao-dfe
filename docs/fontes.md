@@ -1,6 +1,7 @@
 # Fontes consultadas
 
-Consulta realizada em **14/12/2026**. Volte ao [índice](../).
+Consulta realizada em **14/12/2026** e **atualizada em 24/12/2026**
+(calendário do grupo IBS/CBS). Volte ao [índice](../).
 
 ## Fontes oficiais
 
@@ -48,10 +49,10 @@ não foram relidas integralmente para este manual:
   especial os arts. 112 a 114.
 - Resolução CGIBS nº 6, de 30 de abril de 2026 (Regulamento do IBS), em
   especial os arts. 112 a 114.
-- Ato Conjunto RFB/CGIBS nº 4/2026, alterado pelo nº 7/2026 — datas de
-  início da obrigatoriedade do grupo IBS/CBS por documento e regime,
-  incluindo o Simples Nacional (NFS-e em 01/01/2027 e NF-e/NFC-e em
-  01/03/2027 no caso estudado).
+- Ato Conjunto RFB/CGIBS nº 4/2026, alterado pelos nº 7/2026 e
+  27/2026 — datas de início da obrigatoriedade do grupo IBS/CBS por
+  documento e regime, incluindo o Simples puro com data única de
+  01/03/2027 (atualização de 24/12/2026; ver fontes 22 a 25 abaixo).
 - Lei Complementar nº 116/2003 — Lista de Serviços citada no art. 23 do
   Ato nº 12.
 
@@ -112,6 +113,31 @@ capítulo diz isso expressamente.
     MOC MDF-e QR Code), usadas só como apoio e citadas nos capítulos
     quando relevantes.
 
+## Fontes da atualização de 24/12/2026 (calendário)
+
+Consulta em **24/12/2026**, para o calendário de obrigatoriedade do
+grupo IBS/CBS.
+
+22. **Ato Conjunto RFB/CGIBS nº 27, de 22/12/2026** — texto integral
+    oficial em PDF, disponibilizado no site do CGIBS em 23/12/2026.
+    Altera o Ato nº 4/2026: alíneas “e”, “f” e “g” do inciso III e
+    Simples Nacional não optante pelo regime regular em 01/03/2027.
+    https://cgibs.gov.br/upload/arquivos/202612/23212123-ato-conjunto-rfb-cgibs-27pdf-261223-212048.pdf
+23. **CGIBS — lista oficial de Atos Conjuntos** (ementa, data e
+    publicação do Ato nº 27 em 23/12/2026).
+    https://cgibs.gov.br/atos-conjuntos
+24. **Comunicado Conjunto RFB/CGIBS de 23/12/2026** — cobrança de CBS,
+    IBS e Imposto Seletivo a partir de 01/03/2027, tributos e
+    escriturações atuais até 28/02/2027, destaque em teste às
+    alíquotas reais (CBS 10,4% e IBS 0,1%) e exceção expressa do
+    Simples puro até 28/02/2027.
+    https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria
+25. **Análises didáticas do site Atos RFB/CGIBS** (atualizado em
+    24/12/2026), usadas como apoio de leitura:
+    https://silvioalbqrq.github.io/ato-rfb-cgibs/atos-conjuntos/ato-conjunto-27.html
+    e
+    https://silvioalbqrq.github.io/ato-rfb-cgibs/comunicados/comunicado-conjunto-adiamento-23-12-2026.html
+
 ## O que não foi confirmado na fonte oficial
 
 - **Prazo de cancelamento até 31/12/2027:** o Ato nº 12 fixa os prazos
@@ -131,7 +157,12 @@ capítulo diz isso expressamente.
   EPEC da NFC-e (prazo, adoção por UF e revogação anunciada para
   05/04/2027 só em resumos secundários); data de rejeição automática por
   falta do grupo IBS/CBS por documento (depende de nota técnica, não do
-  Ato nº 4/7); tratamento do MEI no calendário; cláusula exata de
+  Ato nº 4/7/27); tratamento do MEI no calendário (o Ato nº 27 não
+  menciona o MEI); data da edição do DOU do Ato nº 27 (confirmada a
+  disponibilização no CGIBS em 23/12/2026); composição do DAS de
+  janeiro e fevereiro de 2027, `regApIBSCBSSN`, `cAtvSN` e Release 4
+  da NT 009 da NFS-e (não resolvidos pelo Ato nº 27 nem pelo
+  Comunicado Conjunto); cláusula exata de
   guarda do MDF-e no Ajuste SINIEF nº 21/2010; prazo de disponibilidade
   da NFS-e no ambiente nacional; portal nacional único de consulta de
   NFC-e. Cada capítulo registra a ressalva no ponto correspondente, sem

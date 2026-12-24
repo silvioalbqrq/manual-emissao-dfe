@@ -1,5 +1,12 @@
 # Manual de emissão de documentos fiscais eletrônicos
 
+> **Atualizado em 24/12/2026** — calendário do grupo IBS/CBS revisado
+> pelo Ato Conjunto RFB/CGIBS nº 27/2026 e pelo Comunicado Conjunto
+> RFB/CGIBS de 23/12/2026: Simples puro com data única de 01/03/2027.
+> Detalhe no
+> [calendário de obrigatoriedade](docs/calendario-obrigatoriedade.md) e
+> no [histórico de alterações](CHANGELOG.md).
+
 Manual prático de emissão, correção, cancelamento e eventos de cinco documentos
 fiscais eletrônicos no contexto da Reforma Tributária do Consumo (IBS e CBS):
 
@@ -26,6 +33,16 @@ registrados — sem substituir a leitura da norma nem a orientação do contador
   **arts. 113 e 114 do Decreto nº 12.955, de 29 de abril de 2026**
   (Regulamento da CBS) e da **Resolução CGIBS nº 6, de 30 de abril de 2026**
   (Regulamento do IBS), com fundamento também no art. 112 desses regulamentos.
+- **Ato Conjunto RFB/CGIBS nº 27, de 22 de dezembro de 2026** (publicado
+  no site do CGIBS em 23/12/2026) e **Comunicado Conjunto RFB/CGIBS de
+  23/12/2026** — atualizam o calendário de obrigatoriedade do grupo
+  IBS/CBS: Simples Nacional não optante pelo regime regular (Simples
+  puro) com data única de **01/03/2027**, alíneas “e”, “f” e “g” também
+  em 01/03/2027, cobrança de CBS/IBS só a partir de 01/03/2027 e
+  exceção expressa do Simples puro até 28/02/2027. Análises:
+  [Ato nº 27](https://silvioalbqrq.github.io/ato-rfb-cgibs/atos-conjuntos/ato-conjunto-27.html)
+  e
+  [Comunicado Conjunto](https://silvioalbqrq.github.io/ato-rfb-cgibs/comunicados/comunicado-conjunto-adiamento-23-12-2026.html).
 - As obrigações de fundo já estavam previstas na Lei Complementar nº 214/2025
   e nos regulamentos de abril de 2026. O Ato nº 12 consolida e detalha o
   procedimento; não altera incidência, base de cálculo, alíquotas nem
@@ -63,14 +80,18 @@ Capítulos do Ato nº 12 usados neste manual:
 ## O que o Ato nº 12 NÃO muda
 
 - **Datas de obrigatoriedade do grupo IBS/CBS:** seguem no Ato Conjunto
-  RFB/CGIBS nº 4/2026, alterado pelo nº 7/2026. O art. 203, parágrafo único,
-  do Ato nº 12 remete as datas de início e as hipóteses de dispensa a ato
-  conjunto específico. Entrar em vigor não é o mesmo que passar a ser
-  exigido em cada operação.
+  RFB/CGIBS nº 4/2026, alterado pelos nº 7/2026 e **27/2026**. O art. 203,
+  parágrafo único, do Ato nº 12 remete as datas de início e as hipóteses
+  de dispensa a ato conjunto específico. Entrar em vigor não é o mesmo
+  que passar a ser exigido em cada operação.
 - Para o caso já estudado de comércio no Simples Nacional que vende por
-  marketplace e presta serviços em oficina: **NFS-e da oficina com IBS/CBS a
-  partir de 01/01/2027** e **NF-e/NFC-e das mercadorias a partir de
-  01/03/2027**. O Ato nº 12 não antecipa nem adia essas datas.
+  marketplace e presta serviços em oficina, supondo Simples puro (sem
+  opção pelo regime regular): **NFS-e da oficina e NF-e/NFC-e das
+  mercadorias com IBS/CBS a partir de 01/03/2027, data única** (Ato
+  nº 27, atualizado em 24/12/2026; a data anterior da NFS-e, 01/01/2027,
+  ficou superada). Até 28/02/2027, exceção expressa de não modificar
+  procedimentos nem destacar CBS/IBS (Comunicado Conjunto de
+  23/12/2026). O Ato nº 12 não antecipa nem adia essas datas.
 - **Alíquotas, base de cálculo e quem é contribuinte:** não mudam com o
   Ato nº 12.
 - **Trabalho de adaptação já feito:** a publicação não exige reiniciar a
@@ -157,5 +178,5 @@ oficiais citados seguem o regime próprio dos atos normativos.
   compras governamentais, regimes específicos) têm regras próprias no Ato
   nº 12 e nos regulamentos; os capítulos apontam onde elas estão, sem
   esgotar o tema.
-- Conteúdo informativo, atualizado em 14/12/2026. Não substitui a análise
+- Conteúdo informativo, atualizado em 24/12/2026. Não substitui a análise
   do contador nem a orientação da administração tributária.
